@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nemotron Safe — Nemotron</title>
+<meta name="description" content="Red segura LGBT+: lugares seguros, contactos de emergencia y alertas.">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/utilities.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+<!-- Skip link para accesibilidad -->
+<a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+<header class="site-header" id="site-header">
+  <div class="header-inner container">
+    <button class="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">N</div>
+      <div class="brand-text">
+        <span class="brand-name">Nemotron</span>
+        <span class="brand-suffix">Safe</span>
+      </div>
+    </div>
+
+    <nav class="main-nav" id="nav-menu">
+      <ul class="nav-list" role="menubar">
+        <li role="none"><a href="#" class="nav-link nav-link-active" role="menuitem" aria-current="page">Inicio</a></li>
+        <li role="none"><a href="#cli" class="nav-link" role="menuitem">CLI</a></li>
+        <li role="none"><a href="#features" class="nav-link" role="menuitem">Características</a></li>
+        <li role="none"><a href="#tests" class="nav-link" role="menuitem">Tests</a></li>
+        <li role="none"><a href="../nemotron-dashboard/index.html" class="nav-link" role="menuitem">Panel</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn theme-toggle" aria-label="Cambiar tema" title="Cambiar tema" aria-pressed="false">
+        <i class="fa-solid fa-moon"></i>
+        <i class="fa-solid fa-sun"></i>
+      </button>
+      <button class="icon-btn lang-toggle" aria-label="Cambiar idioma" title="Idioma: Español">ES</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="page-container min-h-screen">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="tool-category-badge">LGBT</div>
+        <h1 class="hero-title">Nemotron Safe</h1>
+        <p class="hero-sub">Red segura LGBT+: lugares seguros, contactos de emergencia y alertas.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg" id="btn-copy-cli">Copiar CLI <i class="fa-solid fa-copy"></i></button>
+          <button class="btn btn-outline btn-lg" id="btn-open-tests">Ver tests <i class="fa-solid fa-vial"></i></button>
+        </div>
+        <div class="cli-preview mt-6">
+          <div class="cli-label">Comando CLI</div>
+          <div class="cli-code"><span class="cli-prompt">$</span> nemotron-safe red.json lugar</div>
+          <button class="btn btn-sm btn-outline mt-3" id="btn-copy-cli-inline" title="Copiar comando"><i class="fa-solid fa-copy"></i></button>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-card">
+          <i class="fa-solid fa-shield"></i>
+          <span>SAFE</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLI usage -->
+  <section class="cli-section" id="cli">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-title">Uso de la CLI</h2>
+        <p class="section-desc">Ejecuta Nemotron Safe desde la terminal.</p>
+      </header>
+      <div class="cli-block">
+        <div class="cli-header">
+          <span class="cli-lang">bash</span>
+          <button class="btn btn-sm btn-outline" id="btn-copy-cli-main">Copiar</button>
+        </div>
+        <pre class="cli-code-block"><code>$ nemotron-safe red.json lugar</code></pre>
+      </div>
+      <div class="cli-examples mt-4">
+        <h3 class="text-sm fw-semibold mb-2">Ejemplos</h3>
+        <ul class="example-list">
+          <li><code>$ nemotron-safe red.json lugar --help</code></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-title">Características</h2>
+        <p class="section-desc">Lo que Nemotron Safe puede hacer.</p>
+      </header>
+      <ul class="features-list">
+                  <li><i class="fa-solid fa-check"></i> Lugares</li>
+          <li><i class="fa-solid fa-check"></i> Contactos</li>
+          <li><i class="fa-solid fa-check"></i> JSON</li>
+          <li><i class="fa-solid fa-check"></i> CLI</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Tests -->
+  <section class="tests-section" id="tests">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-title">Tests</h2>
+        <p class="section-desc">Cobertura de pruebas automáticas.</p>
+      </header>
+      <div class="stat-grid">
+        <div class="stat-panel">
+          <div class="stat-panel-title">Tests</div>
+          <div class="stat-value">1</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tool detail panel (reusable) -->
+  <section class="tool-detail-panel hidden" id="tool-detail" aria-modal="true" role="dialog" aria-labelledby="tool-detail-title">
+    <button class="panel-close" aria-label="Cerrar detalle">&times;</button>
+    <div class="panel-inner">
+      <div class="panel-header">
+        <h2 id="tool-detail-title" class="panel-title">Detalle</h2>
+      </div>
+      <div class="panel-body" id="panel-body"></div>
+    </div>
+    <div class="panel-backdrop" id="panel-backdrop"></div>
+  </section>
+
+  <!-- Toast -->
+  <div class="toast-container" aria-live="polite" aria-atomic="true" id="toast-container"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div class="brand-mark" aria-hidden="true">N</div>
+      <span class="footer-name">Nemotron</span>
+    </div>
+    <p class="footer-desc">Red segura LGBT+: lugares seguros, contactos de emergencia y alertas.. Código real, verificado.</p>
+    <div class="footer-links">
+      <a href="#" class="footer-link">Documentación</a>
+      <a href="#" class="footer-link">Tests</a>
+      <a href="#" class="footer-link">CLI</a>
+    </div>
+    <div class="footer-copy">© 2026 Nemotron. Código abierto.</div>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/a11y.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/components.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-pride"
+version = "1.0.0"
+description = "Orgullo LGBT+: historia, fechas, banderas y significados."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-pride = "nemotron_pride.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_pride*"]

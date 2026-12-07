@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-sync"
+version = "2.0.0"
+description = "Sincronización bidireccional de carpetas con verificación SHA-256 y caché SQLite."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-sync = "sync.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sync*"]

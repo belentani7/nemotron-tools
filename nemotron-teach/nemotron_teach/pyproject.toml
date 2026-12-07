@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-teach"
+version = "1.0.0"
+description = "Herramienta de ensenanza abierta: tarjetas de leccion, cuestionario y seguimiento de progreso en Markdown/JSON."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-teach = "nemotron_teach.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_teach*"]

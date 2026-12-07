@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-salud"
+version = "2.0.0"
+description = "Salud LGBT+: guías, historiales médicos y recursos afirmativos."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-salud = "salud.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["salud*"]

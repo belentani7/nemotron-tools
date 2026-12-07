@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-asilo"
+version = "1.0.0"
+description = "Proceso de asilo: pasos, formularios, plazos y contactos de apoyo."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-asilo = "nemotron_asilo.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_asilo*"]

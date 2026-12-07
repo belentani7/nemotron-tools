@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-mock"
+version = "1.0.0"
+description = "Servidor HTTP mock: graba peticiones y replaya respuestas enumeradas para desarrollo offline."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-mock = "nemotron_mock.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_mock*"]

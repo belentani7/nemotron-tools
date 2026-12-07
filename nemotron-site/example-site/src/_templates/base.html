@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>{{ title }}</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6}
+header{border-bottom:1px solid #e5e7eb;padding-bottom:1rem;margin-bottom:1.5rem}
+article{margin-bottom:2rem}
+time{color:#6b7280;font-size:0.9rem}
+a{color:#2563eb}
+code{background:#f3f4f6;padding:0.15rem 0.4rem;border-radius:4px}
+</style>
+</head>
+<body>
+<header><a href="{{ base_url }}/">Home</a></header>
+<main>{{ body }}</main>
+<footer style="margin-top:3rem;padding-top:1rem;border-top:1px solid #e5e7eb;color:#6b7280;font-size:0.85rem">
+  generado con nemotron-site · {{ now }}
+</footer>
+</body>
+</html>

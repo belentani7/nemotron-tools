@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-notes"
+version = "1.0.0"
+description = "Notas Markdown locales con busqueda FTS5 y enlaces [[wiki]]."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-notes = "nemotron_notes.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_notes*"]

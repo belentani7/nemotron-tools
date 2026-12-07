@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-gen"
+version = "2.0.0"
+description = "Generador de código: andamiaje de proyectos desde plantillas con {{var}}."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-gen = "gen.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gen*"]

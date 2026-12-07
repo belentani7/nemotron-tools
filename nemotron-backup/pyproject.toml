@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-backup"
+version = "2.0.0"
+description = "Backup incremental con deduplicación por contenido, índice SQLite y verificación de checksums."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-backup = "backup.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["backup*"]

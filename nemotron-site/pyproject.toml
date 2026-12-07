@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-site"
+version = "2.0.0"
+description = "Generador de sitios estáticos: Markdown + frontmatter a HTML, sitemap, RSS, live-reload."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-site = "site.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["site*"]

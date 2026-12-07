@@ -1,0 +1,201 @@
+/* ========================================
+   nemotron-dashboard — i18n (ES / EN / PT)
+   Internacionalización de toda la interfaz
+   ======================================== */
+
+const i18n = {
+  locales: { es: "Español", en: "English", pt: "Português" },
+  current: "es",
+  data: {
+    es: {
+      appName: "Nemotron Dashboard",
+      tagline: "Herramientas de productividad, seguridad y publicación estática.",
+      navHome: "Inicio",
+      navSync: "Sincronización",
+      navAudit: "Auditoría",
+      navSite: "Sitio estático",
+      navVault: "Bóveda",
+      navBackup: "Backup",
+      navTools: "Más herramientas",
+      themeToggle: "Cambiar tema",
+      langToggle: "Cambiar idioma",
+      viewAll: "Ver todas las herramientas",
+      searchPlaceholder: "Buscar herramientas…",
+      filterAll: "Todas",
+      filterUtil: "Útil para ti",
+      filterVibe: "Vibe coding",
+      filterBenefit: "Beneficiosas",
+      filterTeach: "Enseñanza",
+      filterMig: "Inmigrantes",
+      filterLgbt: "LGBT",
+      heroTitle: "<span>Nemotron</span> Dashboard",
+      heroSub: "Un conjunto de herramientas de productividad, seguridad y publicación estática. Código real, sin demos.",
+      btnExplore: "Explorar herramientas",
+      btnQuickStatus: "Estado rápido",
+      statTools: "Herramientas",
+      statModules: "Módulos",
+      statTests: "Tests pasando",
+      sectionToolsTitle: "Todas las herramientas",
+      sectionToolsDesc: "Cada herramienta es una aplicación real con CLI y tests. Código literal, sin placeholders.",
+      emptyTitle: "No se encontraron herramientas",
+      emptyDesc: "Intenta ajustar los filtros o la búsqueda.",
+      btnReset: "Restablecer filtros",
+      detailClose: "Cerrar detalle de herramienta",
+      footerDesc: "Herramientas de productividad, seguridad y publicación estática. Código abierto, verificado.",
+      footerDocs: "Documentación",
+      footerTests: "Tests",
+      footerCli: "CLI",
+      footerPrivacy: "Privacidad",
+      footerCopy: "© 2026 Nemotron. Código abierto.",
+      toastCopied: "Copiado al portapapeles",
+      toastError: "Ocurrió un error",
+      toastSuccess: "Operación completada",
+      toolOpenCli: "Abrir CLI",
+      toolViewTests: "Ver tests",
+      toolSource: "Código fuente",
+      catUtil: "Útil para ti",
+      catVibe: "Vibe coding",
+      catBenefit: "Beneficiosas",
+      catTeach: "Enseñanza abierta",
+      catMig: "Inmigrantes",
+      catLgbt: "LGBT",
+    },
+    en: {
+      appName: "Nemotron Dashboard",
+      tagline: "Productivity, security and static publishing tools.",
+      navHome: "Home",
+      navSync: "Sync",
+      navAudit: "Audit",
+      navSite: "Static Site",
+      navVault: "Vault",
+      navBackup: "Backup",
+      navTools: "More tools",
+      themeToggle: "Toggle theme",
+      langToggle: "Change language",
+      viewAll: "View all tools",
+      searchPlaceholder: "Search tools…",
+      filterAll: "All",
+      filterUtil: "Useful for you",
+      filterVibe: "Vibe coding",
+      filterBenefit: "Beneficial",
+      filterTeach: "Teaching",
+      filterMig: "Immigrants",
+      filterLgbt: "LGBT",
+      heroTitle: "<span>Nemotron</span> Dashboard",
+      heroSub: "A set of productivity, security and static publishing tools. Real code, no demos.",
+      btnExplore: "Explore tools",
+      btnQuickStatus: "Quick status",
+      statTools: "Tools",
+      statModules: "Modules",
+      statTests: "Tests passing",
+      sectionToolsTitle: "All tools",
+      sectionToolsDesc: "Each tool is a real application with CLI and tests. Literal code, no placeholders.",
+      emptyTitle: "No tools found",
+      emptyDesc: "Try adjusting the filters or search.",
+      btnReset: "Reset filters",
+      detailClose: "Close tool detail",
+      footerDesc: "Productivity, security and static publishing tools. Open source, verified.",
+      footerDocs: "Documentation",
+      footerTests: "Tests",
+      footerCli: "CLI",
+      footerPrivacy: "Privacy",
+      footerCopy: "© 2026 Nemotron. Open source.",
+      toastCopied: "Copied to clipboard",
+      toastError: "An error occurred",
+      toastSuccess: "Operation completed",
+      toolOpenCli: "Open CLI",
+      toolViewTests: "View tests",
+      toolSource: "Source code",
+      catUtil: "Useful for you",
+      catVibe: "Vibe coding",
+      catBenefit: "Beneficial",
+      catTeach: "Open teaching",
+      catMig: "Immigrants",
+      catLgbt: "LGBT",
+    },
+    pt: {
+      appName: "Painel Nemotron",
+      tagline: "Ferramentas de produtividade, segurança e publicação estática.",
+      navHome: "Início",
+      navSync: "Sincronização",
+      navAudit: "Auditoria",
+      navSite: "Site estático",
+      navVault: "Cofre",
+      navBackup: "Backup",
+      navTools: "Mais ferramentas",
+      themeToggle: "Alternar tema",
+      langToggle: "Mudar idioma",
+      viewAll: "Ver todas as ferramentas",
+      searchPlaceholder: "Buscar ferramentas…",
+      filterAll: "Todas",
+      filterUtil: "Útil para você",
+      filterVibe: "Vibe coding",
+      filterBenefit: "Benéficas",
+      filterTeach: "Ensino",
+      filterMig: "Imigrantes",
+      filterLgbt: "LGBT",
+      heroTitle: "<span>Nemotron</span> Dashboard",
+      heroSub: "Um conjunto de ferramentas de produtividade, segurança e publicação estática. Código real, sem demos.",
+      btnExplore: "Explorar ferramentas",
+      btnQuickStatus: "Status rápido",
+      statTools: "Ferramentas",
+      statModules: "Módulos",
+      statTests: "Testes passando",
+      sectionToolsTitle: "Todas as ferramentas",
+      sectionToolsDesc: "Cada ferramenta é uma aplicação real com CLI e testes. Código literal, sem placeholders.",
+      emptyTitle: "Nenhuma ferramenta encontrada",
+      emptyDesc: "Tente ajustar os filtros ou a busca.",
+      btnReset: "Redefinir filtros",
+      detailClose: "Fechar detalhe da ferramenta",
+      footerDesc: "Ferramentas de produtividade, segurança e publicação estática. Código aberto, verificado.",
+      footerDocs: "Documentação",
+      footerTests: "Testes",
+      footerCli: "CLI",
+      footerPrivacy: "Privacidade",
+      footerCopy: "© 2026 Nemotron. Código aberto.",
+      toastCopied: "Copiado para a área de transferência",
+      toastError: "Ocorreu um erro",
+      toastSuccess: "Operação concluída",
+      toolOpenCli: "Abrir CLI",
+      toolViewTests: "Ver testes",
+      toolSource: "Código fonte",
+      catUtil: "Útil para você",
+      catVibe: "Vibe coding",
+      catBenefit: "Benéficas",
+      catTeach: "Ensino aberto",
+      catMig: "Imigrantes",
+      catLgbt: "LGBT",
+    },
+  },
+
+  t(key) {
+    const ns = this.data[this.current];
+    return ns && ns[key] ? ns[key] : key;
+  },
+
+  set(locale) {
+    if (this.data[locale]) {
+      this.current = locale;
+      document.documentElement.lang = locale;
+      this.apply();
+    }
+  },
+
+  apply() {
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      const val = this.t(key);
+      if (el.tagName === "INPUT" && el.type === "search") {
+        el.placeholder = val;
+      } else {
+        el.innerHTML = val;
+      }
+    });
+    document.querySelectorAll("[data-i18n-attr]").forEach((el) => {
+      const [attr, key] = el.getAttribute("data-i18n-attr").split("|");
+      el.setAttribute(attr, this.t(key));
+    });
+    const langBtn = document.querySelector(".lang-toggle");
+    if (langBtn) langBtn.textContent = this.current.toUpperCase();
+  },
+};

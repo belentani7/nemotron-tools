@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-check"
+version = "2.0.0"
+description = "Comprobador de salud: HTTP, puertos TCP, expiración SSL."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-check = "check.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["check*"]

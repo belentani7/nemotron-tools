@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-timer"
+version = "1.0.0"
+description = "Temporizador y cronometro de consola: cuenta regresiva, intervalos, alarmas."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-timer = "nemotron_timer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_timer*"]

@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-tramites"
+version = "1.0.0"
+description = "Tramites para inmigrantes: lista de requisitos, estados y documentos."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-tramites = "nemotron_tramites.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_tramites*"]

@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-tui"
+version = "1.0.0"
+description = "Panel de terminal: reloj, lista de tareas y refresco en vivo."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-tui = "nemotron_tui.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_tui*"]

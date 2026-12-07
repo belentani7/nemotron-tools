@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-refactor"
+version = "1.0.0"
+description = "Refactorizacion Python basada en AST: extraer variable, renombrar simbolo, buscar usos."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-refactor = "nemotron_refactor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_refactor*"]

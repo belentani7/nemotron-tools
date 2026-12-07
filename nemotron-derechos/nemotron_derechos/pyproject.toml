@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-derechos"
+version = "1.0.0"
+description = "Derechos LGBT+: leyes, protecciones, denuncias y recursos legales por pais/region."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-derechos = "nemotron_derechos.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_derechos*"]

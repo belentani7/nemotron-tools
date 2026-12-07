@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-monitor"
+version = "2.0.0"
+description = "Monitor de procesos: vigila un comando, reinicia al fallar, registra tiempo."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-monitor = "monitor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["monitor*"]

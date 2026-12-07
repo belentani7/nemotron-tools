@@ -1,0 +1,16 @@
+[project]
+name = "nemotron-convert"
+version = "1.0.0"
+description = "Convertidor de archivos: CSV<->JSON, Markdown<->HTML, transformacion de casos de texto."
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+nemotron-convert = "nemotron_convert.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nemotron_convert*"]

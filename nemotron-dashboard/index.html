@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nemotron Dashboard — Herramientas de productividad</title>
+<meta name="description" content="Panel de herramientas Nemotron: sincronización, auditoría, sitio estático, bóveda de secretos, backup y más.">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/utilities.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+<!-- Skip link para accesibilidad -->
+<a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+<header class="site-header" id="site-header">
+  <div class="header-inner container">
+    <button class="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">N</div>
+      <div class="brand-text">
+        <span class="brand-name">Nemotron</span>
+        <span class="brand-suffix">Dashboard</span>
+      </div>
+    </div>
+
+    <nav class="main-nav" id="nav-menu">
+      <ul class="nav-list" role="menubar">
+        <li role="none"><a href="#" class="nav-link nav-link-active" role="menuitem" aria-current="page">Inicio</a></li>
+        <li role="none"><a href="#sync" class="nav-link" role="menuitem">Sincronización</a></li>
+        <li role="none"><a href="#audit" class="nav-link" role="menuitem">Auditoría</a></li>
+        <li role="none"><a href="#site" class="nav-link" role="menuitem">Sitio estático</a></li>
+        <li role="none"><a href="#vault" class="nav-link" role="menuitem">Bóveda</a></li>
+        <li role="none"><a href="#backup" class="nav-link" role="menuitem">Backup</a></li>
+        <li role="none"><a href="#tools" class="nav-link" role="menuitem">Más herramientas</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn theme-toggle" aria-label="Cambiar tema" title="Cambiar tema" aria-pressed="false">
+        <i class="fa-solid fa-moon"></i>
+        <i class="fa-solid fa-sun"></i>
+      </button>
+      <button class="icon-btn lang-toggle" aria-label="Cambiar idioma" title="Idioma: Español">
+        ES
+      </button>
+      <button class="btn btn-primary header-btn" aria-label="Abrir herramientas">Ver todas las herramientas <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="page-container">
+  <!-- Hero / bienvenida -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h1 class="hero-title"><span class="hero-accent">Nemotron</span> Dashboard</h1>
+        <p class="hero-sub">Un conjunto de herramientas de productividad, seguridad y publicación estática. Código real, sin demos.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg" id="btn-open-tools">Explorar herramientas <i class="fa-solid fa-layer-group"></i></button>
+          <button class="btn btn-outline btn-lg" id="btn-quick-status">Estado rápido <i class="fa-solid fa-chart-simple"></i></button>
+        </div>
+        <div class="hero-stats" aria-label="Estadísticas del panel">
+          <div class="stat">
+            <span class="stat-value" id="stat-tools">30</span>
+            <span class="stat-label">Herramientas</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="stat-modules">120+</span>
+            <span class="stat-label">Módulos</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="stat-tests">51</span>
+            <span class="stat-label">Tests pasando</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-card visual-sync">
+          <i class="fa-solid fa-arrows-rotate"></i>
+          <span>Sync</span>
+        </div>
+        <div class="visual-card visual-audit">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>Audit</span>
+        </div>
+        <div class="visual-card visual-site">
+          <i class="fa-solid fa-code"></i>
+          <span>Site</span>
+        </div>
+        <div class="visual-card visual-vault">
+          <i class="fa-solid fa-lock"></i>
+          <span>Vault</span>
+        </div>
+        <div class="visual-card visual-backup">
+          <i class="fa-solid fa-database"></i>
+          <span>Backup</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Barra de búsqueda global -->
+  <section class="toolbar-section">
+    <div class="container">
+      <div class="toolbar">
+        <div class="search-box" role="search" aria-label="Búsqueda global de herramientas">
+          <label class="visually-hidden" for="global-search">Buscar herramientas</label>
+          <input type="search" id="global-search" placeholder="Buscar herramienta…" aria-autocomplete="list" role="combobox">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="filter-chips" role="group" aria-label="Filtrar por categoría">
+          <button class="chip chip-active" data-category="all">Todas</button>
+          <button class="chip" data-category="util">Útil para ti</button>
+          <button class="chip" data-category="vibe">Vibe coding</button>
+          <button class="chip" data-category="benefit">Beneficiosas</button>
+          <button class="chip" data-category="teach">Enseñanza</button>
+          <button class="chip" data-category="mig">Inmigrantes</button>
+          <button class="chip" data-category="lgbt">LGBT</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grid de herramientas -->
+  <section class="tools-section" id="tools-grid">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-title">Todas las herramientas</h2>
+        <p class="section-desc">Cada herramienta es una aplicación real con CLI y tests. Código literal, sin placeholders.</p>
+      </header>
+
+      <div class="tools-grid" id="tools-container" role="grid" aria-label="Catálogo de herramientas Nemotron">
+        <!-- Las herramientas se inyectan aquí por JS -->
+      </div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-icon"><i class="fa-solid fa-magnifying-glass-slash"></i></div>
+        <h3 class="empty-title">No se encontraron herramientas</h3>
+        <p class="empty-desc">Intenta ajustar los filtros o la búsqueda.</p>
+        <button class="btn btn-outline" id="btn-reset-filters">Restablecer filtros</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tarjeta de detalle de herramienta (slide-in) -->
+  <section class="tool-detail-panel hidden" id="tool-detail" aria-modal="true" role="dialog" aria-labelledby="tool-detail-title">
+    <button class="panel-close" aria-label="Cerrar detalle de herramienta">&times;</button>
+    <div class="panel-inner">
+      <div class="panel-header">
+        <h2 id="tool-detail-title" class="panel-title">Herramienta</h2>
+        <div class="panel-badges" id="panel-badges"></div>
+      </div>
+      <div class="panel-body">
+        <div class="panel-description" id="panel-description"></div>
+        <div class="panel-meta" id="panel-meta"></div>
+        <div class="panel-features" id="panel-features"></div>
+        <div class="panel-actions" id="panel-actions"></div>
+      </div>
+    </div>
+    <div class="panel-backdrop" id="panel-backdrop"></div>
+  </section>
+
+  <!-- Toast de notificaciones -->
+  <div class="toast-container" aria-live="polite" aria-atomic="true" id="toast-container"></div>
+
+  <!-- Estadísticas rápidas (gráficos Canvas) -->
+  <section class="stats-section">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-title">Estado del ecosistema</h2>
+        <p class="section-desc">Distribución de herramientas y tests por categoría.</p>
+      </header>
+      <div class="stats-grid">
+        <div class="stat-panel">
+          <div class="stat-panel-title">Tests por categoría</div>
+          <canvas id="chart-tests" height="200"></canvas>
+        </div>
+        <div class="stat-panel">
+          <div class="stat-panel-title">Distribución por categoría</div>
+          <canvas id="chart-dist" height="200"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div class="brand-mark" aria-hidden="true">N</div>
+      <span class="footer-name">Nemotron Dashboard</span>
+    </div>
+    <p class="footer-desc" id="footer-desc">Herramientas de productividad, seguridad y publicación estática. Código real, verificado.</p>
+    <div class="footer-links">
+      <a href="#" class="footer-link">Documentación</a>
+      <a href="#" class="footer-link">Tests</a>
+      <a href="#" class="footer-link">CLI</a>
+      <a href="#" class="footer-link">Privacidad</a>
+    </div>
+    <div class="footer-copy" id="footer-copy">© 2026 Nemotron. Código abierto.</div>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/a11y.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/components.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
