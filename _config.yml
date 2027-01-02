@@ -1,0 +1,6 @@
+# Internal engineering files are retained in source control, not deployed to Pages.
+exclude:
+  - "generate_frontends.py"
+  - "run_all_tests.py"
+  - "run_tests.py"
+  - "test_edu_terminal.mjs"
